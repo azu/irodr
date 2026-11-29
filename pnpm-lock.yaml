@@ -7,8 +7,8 @@ settings:
 catalogs:
   default:
     '@netlify/blobs':
-      specifier: 11.1.11
-      version: 11.1.11
+      specifier: 11.1.12
+      version: 11.1.12
     '@playwright/test':
       specifier: 1.65.1
       version: 1.65.1
@@ -65,7 +65,7 @@ importers:
     dependencies:
       '@netlify/blobs':
         specifier: 'catalog:'
-        version: 11.1.11
+        version: 11.1.12
       '@stylexjs/stylex':
         specifier: 'catalog:'
         version: 0.19.2
@@ -392,8 +392,8 @@ packages:
     resolution: {integrity: sha512-9i1SR6tYeQ3o1beLeVMxhN6Fq513m9TZlTs+46+4JgvSNkaFoW9S4WrpV5MjzE+0CzVoC+dZ4RfZDIgW6+afnQ==}
     engines: {node: '>= 10'}
 
-  '@netlify/blobs@11.1.11':
-    resolution: {integrity: sha512-lwAANKM/FKG8GdLRbDQy2ttGBPSFacF41rdMuC/AnMUI39VKDC7uCkBd0IlsP8H3/LDcC/OqwgmXvjgy22m5Og==}
+  '@netlify/blobs@11.1.12':
+    resolution: {integrity: sha512-ZWz93bFnawIlMgFE4+nid/NnNTB6/dYCgh6MIWZYjVU4+Em8UdLr30q5qpTWCeWNvueUGYk0gevGNhM1QSAvFQ==}
     engines: {node: '>=22.12.0'}
 
   '@netlify/dev-utils@6.1.1':
@@ -2473,7 +2473,7 @@ snapshots:
       '@napi-rs/keyring-win32-ia32-msvc': 2.1.2
       '@napi-rs/keyring-win32-x64-msvc': 2.1.2
 
-  '@netlify/blobs@11.1.11':
+  '@netlify/blobs@11.1.12':
     dependencies:
       '@netlify/dev-utils': 6.1.1
       '@netlify/otel': 7.0.9
