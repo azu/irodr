@@ -7,8 +7,8 @@ settings:
 catalogs:
   default:
     '@netlify/blobs':
-      specifier: 11.1.12
-      version: 11.1.12
+      specifier: 11.1.13
+      version: 11.1.13
     '@playwright/test':
       specifier: 1.65.2
       version: 1.65.2
@@ -25,8 +25,8 @@ catalogs:
       specifier: 14.2.0
       version: 14.2.0
     '@types/node':
-      specifier: 24.19.4
-      version: 24.19.4
+      specifier: 24.19.5
+      version: 24.19.5
     '@types/react':
       specifier: 19.3.3
       version: 19.3.3
@@ -65,7 +65,7 @@ importers:
     dependencies:
       '@netlify/blobs':
         specifier: 'catalog:'
-        version: 11.1.12
+        version: 11.1.13
       '@stylexjs/stylex':
         specifier: 'catalog:'
         version: 0.19.2
@@ -96,7 +96,7 @@ importers:
         version: 14.2.0
       '@types/node':
         specifier: 'catalog:'
-        version: 24.19.4
+        version: 24.19.5
       '@types/react':
         specifier: 'catalog:'
         version: 19.3.3
@@ -105,7 +105,7 @@ importers:
         version: 19.3.0(@types/react@19.3.3)
       '@vitejs/plugin-react':
         specifier: 'catalog:'
-        version: 6.3.1(@rolldown/plugin-babel@0.2.4(@babel/core@7.29.7)(@babel/runtime@7.29.7)(rolldown@1.2.9)(vite@8.3.0(@types/node@24.19.4)))(babel-plugin-react-compiler@1.0.0)(oxc-transform-react@0.158.0)(vite@8.3.0(@types/node@24.19.4))
+        version: 6.3.1(@rolldown/plugin-babel@0.2.4(@babel/core@7.29.7)(@babel/runtime@7.29.7)(rolldown@1.2.9)(vite@8.3.0(@types/node@24.19.5)))(babel-plugin-react-compiler@1.0.0)(oxc-transform-react@0.158.0)(vite@8.3.0(@types/node@24.19.5))
       eslint-plugin-baseline-js:
         specifier: 'catalog:'
         version: 0.7.5(eslint@10.11.0)
@@ -114,7 +114,7 @@ importers:
         version: 0.158.0
       vite-plus:
         specifier: 'catalog:'
-        version: 1.6.0(@opentelemetry/api@1.9.1)(@types/node@24.19.4)(playwright@1.65.2)
+        version: 1.6.0(@opentelemetry/api@1.9.1)(@types/node@24.19.5)(playwright@1.65.2)
 
   lib/oxlint-plugin-immutable: {}
 
@@ -392,16 +392,16 @@ packages:
     resolution: {integrity: sha512-9i1SR6tYeQ3o1beLeVMxhN6Fq513m9TZlTs+46+4JgvSNkaFoW9S4WrpV5MjzE+0CzVoC+dZ4RfZDIgW6+afnQ==}
     engines: {node: '>= 10'}
 
-  '@netlify/blobs@11.1.12':
-    resolution: {integrity: sha512-ZWz93bFnawIlMgFE4+nid/NnNTB6/dYCgh6MIWZYjVU4+Em8UdLr30q5qpTWCeWNvueUGYk0gevGNhM1QSAvFQ==}
+  '@netlify/blobs@11.1.13':
+    resolution: {integrity: sha512-axYMxZHvQ6q1CytgTHKxKr9q1W0nCyH5DEDvtIuyPGwG6MHPOeVpcsIkisZn0Hb85Wl+ePsqTM683aCVr6UZOQ==}
     engines: {node: '>=22.12.0'}
 
-  '@netlify/dev-utils@6.1.1':
-    resolution: {integrity: sha512-5g634zUJnha3Iw+Jmu+P7s8TDrRLtNc0O8WslHx1FTXLYS2RmHdiBJK3Pj3JCepUcOR3dyLr4psXb2qWUXuRWQ==}
+  '@netlify/dev-utils@6.1.2':
+    resolution: {integrity: sha512-xnUVPRs/hN8JF4/ZOUI1CtSVrGZVwz8+MCLuqJYqHM3+vcSqxlD9iX+tcDJPYB8Ly7t7Pu4h9mWt8XHJKzLebA==}
     engines: {node: '>=22.12.0'}
 
-  '@netlify/otel@7.0.9':
-    resolution: {integrity: sha512-woLrznx8rRqrjQu2V2BvK9pf9JbPjIj+685/FI/CuZfjZ8aIwIVJhsLPUgVnlAWq5aSBh3J6GH+vA5RjSZjW/g==}
+  '@netlify/otel@7.0.10':
+    resolution: {integrity: sha512-E7XkEj/lv9HNf/MGDi+W54D2w+zZHq+uBSg9PTeIxwPAe4ArD9tW+r24P+NgdnQLfSz5NH5uhRJTpULoEFQL1A==}
     engines: {node: '>=22.12.0'}
 
   '@netlify/runtime-utils@3.1.0':
@@ -995,9 +995,6 @@ packages:
       vite:
         optional: true
 
-  '@rolldown/pluginutils@1.0.1':
-    resolution: {integrity: sha512-2j9bGt5Jh8hj+vPtgzPtl72j0yRxHAyumoo6TNfAjsLB04UtpSvPbPcDcBMxz7n+9CYB0c1GxQFxYRg2jimqGw==}
-
   '@rolldown/pluginutils@1.1.1':
     resolution: {integrity: sha512-glFIJDvLNDtJhT9qrMFWLPbvS+skxgt4L0K8Ei2YtnhPysAJnsI7nyxSJxKj4ADeKX0OLjC4ntRkwpLOoS3rwA==}
 
@@ -1055,8 +1052,8 @@ packages:
   '@types/mdurl@2.0.0':
     resolution: {integrity: sha512-RGdgjQUZba5p6QEFAVx2OGb8rQDL/cPRG7GiedRzMcJ1tYnUANBncjbSB1NRGwbvjcPeikRABz2nshyPk1bhWg==}
 
-  '@types/node@24.19.4':
-    resolution: {integrity: sha512-s04odlR3ksJrLu7QLi+pddkWLD0RmSbcP9KuWn2/ozQKAp/YgwBC/6x9kJj8yAzZnGPfxePm7zm7nysVPCRagw==}
+  '@types/node@24.19.5':
+    resolution: {integrity: sha512-ec/rFZqAUZi/EC7ULlCz+5PA1LhVyJRuKosNWxIwxqmTBl2s3HrNfHePxJboPKzzjPl4POoSp1b0bSyrjz2sRQ==}
 
   '@types/react-dom@19.3.0':
     resolution: {integrity: sha512-ZI7bU42mZXXKHn/qNLEw2IrbiINU7X5+vfgdixBHkCNpYWXjKgfQ/P+uyGb5CjOLB9UcnTeg3rylQtV2hym44Q==}
@@ -2476,15 +2473,15 @@ snapshots:
       '@napi-rs/keyring-win32-ia32-msvc': 2.1.2
       '@napi-rs/keyring-win32-x64-msvc': 2.1.2
 
-  '@netlify/blobs@11.1.12':
+  '@netlify/blobs@11.1.13':
     dependencies:
-      '@netlify/dev-utils': 6.1.1
-      '@netlify/otel': 7.0.9
+      '@netlify/dev-utils': 6.1.2
+      '@netlify/otel': 7.0.10
       '@netlify/runtime-utils': 3.1.0
     transitivePeerDependencies:
       - supports-color
 
-  '@netlify/dev-utils@6.1.1':
+  '@netlify/dev-utils@6.1.2':
     dependencies:
       '@napi-rs/keyring': 2.1.2
       '@whatwg-node/server': 0.11.0
@@ -2499,7 +2496,7 @@ snapshots:
       parse-gitignore: 2.0.0
       semver: 7.8.5
 
-  '@netlify/otel@7.0.9':
+  '@netlify/otel@7.0.10':
     dependencies:
       '@opentelemetry/api': 1.9.1
       '@opentelemetry/core': 2.12.0(@opentelemetry/api@1.9.1)
@@ -2813,17 +2810,15 @@ snapshots:
   '@rolldown/binding-win32-x64-msvc@1.2.9':
     optional: true
 
-  '@rolldown/plugin-babel@0.2.4(@babel/core@7.29.7)(@babel/runtime@7.29.7)(rolldown@1.2.9)(vite@8.3.0(@types/node@24.19.4))':
+  '@rolldown/plugin-babel@0.2.4(@babel/core@7.29.7)(@babel/runtime@7.29.7)(rolldown@1.2.9)(vite@8.3.0(@types/node@24.19.5))':
     dependencies:
       '@babel/core': 7.29.7
       picomatch: 4.0.7
       rolldown: 1.2.9
     optionalDependencies:
       '@babel/runtime': 7.29.7
-      vite: 8.3.0(@types/node@24.19.4)
+      vite: 8.3.0(@types/node@24.19.5)
     optional: true
-
-  '@rolldown/pluginutils@1.0.1': {}
 
   '@rolldown/pluginutils@1.1.1': {}
 
@@ -2905,7 +2900,7 @@ snapshots:
 
   '@types/mdurl@2.0.0': {}
 
-  '@types/node@24.19.4':
+  '@types/node@24.19.5':
     dependencies:
       undici-types: 7.24.6
 
@@ -2917,38 +2912,38 @@ snapshots:
     dependencies:
       csstype: 3.2.3
 
-  '@vitejs/plugin-react@6.3.1(@rolldown/plugin-babel@0.2.4(@babel/core@7.29.7)(@babel/runtime@7.29.7)(rolldown@1.2.9)(vite@8.3.0(@types/node@24.19.4)))(babel-plugin-react-compiler@1.0.0)(oxc-transform-react@0.158.0)(vite@8.3.0(@types/node@24.19.4))':
+  '@vitejs/plugin-react@6.3.1(@rolldown/plugin-babel@0.2.4(@babel/core@7.29.7)(@babel/runtime@7.29.7)(rolldown@1.2.9)(vite@8.3.0(@types/node@24.19.5)))(babel-plugin-react-compiler@1.0.0)(oxc-transform-react@0.158.0)(vite@8.3.0(@types/node@24.19.5))':
     dependencies:
       '@rolldown/pluginutils': 1.1.1
-      vite: 8.3.0(@types/node@24.19.4)
+      vite: 8.3.0(@types/node@24.19.5)
     optionalDependencies:
-      '@rolldown/plugin-babel': 0.2.4(@babel/core@7.29.7)(@babel/runtime@7.29.7)(rolldown@1.2.9)(vite@8.3.0(@types/node@24.19.4))
+      '@rolldown/plugin-babel': 0.2.4(@babel/core@7.29.7)(@babel/runtime@7.29.7)(rolldown@1.2.9)(vite@8.3.0(@types/node@24.19.5))
       babel-plugin-react-compiler: 1.0.0
       oxc-transform-react: 0.158.0
 
-  '@vitest/browser-preview@5.1.0(vite@8.3.0(@types/node@24.19.4))(vitest@5.1.2)':
+  '@vitest/browser-preview@5.1.0(vite@8.3.0(@types/node@24.19.5))(vitest@5.1.2)':
     dependencies:
       '@testing-library/dom': 10.4.2
       '@testing-library/user-event': 14.6.8(@testing-library/dom@10.4.2)
-      '@vitest/browser': 5.1.0(vite@8.3.0(@types/node@24.19.4))(vitest@5.1.2)
-      vitest: 5.1.2(@opentelemetry/api@1.9.1)(@types/node@24.19.4)(@vitest/browser-preview@5.1.0(@voidzero-dev/vite-plus-core@1.6.0(@types/node@24.19.4))(vitest@5.1.2))(vite@8.3.0(@types/node@24.19.4))
+      '@vitest/browser': 5.1.0(vite@8.3.0(@types/node@24.19.5))(vitest@5.1.2)
+      vitest: 5.1.2(@opentelemetry/api@1.9.1)(@types/node@24.19.5)(@vitest/browser-preview@5.1.0(@voidzero-dev/vite-plus-core@1.6.0(@types/node@24.19.5))(vitest@5.1.2))(vite@8.3.0(@types/node@24.19.5))
     transitivePeerDependencies:
       - bufferutil
       - msw
       - utf-8-validate
       - vite
 
-  '@vitest/browser@5.1.0(vite@8.3.0(@types/node@24.19.4))(vitest@5.1.2)':
+  '@vitest/browser@5.1.0(vite@8.3.0(@types/node@24.19.5))(vitest@5.1.2)':
     dependencies:
       '@blazediff/core': 1.10.0
-      '@vitest/mocker': 5.1.0(vite@8.3.0(@types/node@24.19.4))
+      '@vitest/mocker': 5.1.0(vite@8.3.0(@types/node@24.19.5))
       '@vitest/ui': 5.1.0(vitest@5.1.2)
       '@vitest/utils': 5.1.0
       magic-string: 1.4.3
       pngjs: 7.0.0
       sirv: 3.0.2
       tinyrainbow: 3.2.0
-      vitest: 5.1.2(@opentelemetry/api@1.9.1)(@types/node@24.19.4)(@vitest/browser-preview@5.1.0(@voidzero-dev/vite-plus-core@1.6.0(@types/node@24.19.4))(vitest@5.1.2))(vite@8.3.0(@types/node@24.19.4))
+      vitest: 5.1.2(@opentelemetry/api@1.9.1)(@types/node@24.19.5)(@vitest/browser-preview@5.1.0(@voidzero-dev/vite-plus-core@1.6.0(@types/node@24.19.5))(vitest@5.1.2))(vite@8.3.0(@types/node@24.19.5))
       ws: 8.22.0
     transitivePeerDependencies:
       - bufferutil
@@ -2956,32 +2951,32 @@ snapshots:
       - utf-8-validate
       - vite
 
-  '@vitest/mocker@5.1.0(@voidzero-dev/vite-plus-core@1.6.0(@types/node@24.19.4))':
+  '@vitest/mocker@5.1.0(@voidzero-dev/vite-plus-core@1.6.0(@types/node@24.19.5))':
     dependencies:
       '@jridgewell/trace-mapping': 0.3.31
       '@vitest/spy': 5.1.0
       estree-walker: 3.0.3
       magic-string: 1.4.3
     optionalDependencies:
-      vite: '@voidzero-dev/vite-plus-core@1.6.0(@types/node@24.19.4)'
+      vite: '@voidzero-dev/vite-plus-core@1.6.0(@types/node@24.19.5)'
 
-  '@vitest/mocker@5.1.0(vite@8.3.0(@types/node@24.19.4))':
+  '@vitest/mocker@5.1.0(vite@8.3.0(@types/node@24.19.5))':
     dependencies:
       '@jridgewell/trace-mapping': 0.3.31
       '@vitest/spy': 5.1.0
       estree-walker: 3.0.3
       magic-string: 1.4.3
     optionalDependencies:
-      vite: 8.3.0(@types/node@24.19.4)
+      vite: 8.3.0(@types/node@24.19.5)
 
-  '@vitest/mocker@5.1.2(vite@8.3.0(@types/node@24.19.4))':
+  '@vitest/mocker@5.1.2(vite@8.3.0(@types/node@24.19.5))':
     dependencies:
       '@jridgewell/trace-mapping': 0.3.31
       '@vitest/spy': 5.1.2
       estree-walker: 3.0.3
       magic-string: 1.4.5
     optionalDependencies:
-      vite: 8.3.0(@types/node@24.19.4)
+      vite: 8.3.0(@types/node@24.19.5)
 
   '@vitest/pretty-format@5.1.0':
     dependencies:
@@ -3006,7 +3001,7 @@ snapshots:
       pathe: 2.0.3
       sirv: 3.0.2
       tinyrainbow: 3.2.0
-      vitest: 5.1.2(@opentelemetry/api@1.9.1)(@types/node@24.19.4)(@vitest/browser-preview@5.1.0(@voidzero-dev/vite-plus-core@1.6.0(@types/node@24.19.4))(vitest@5.1.2))(vite@8.3.0(@types/node@24.19.4))
+      vitest: 5.1.2(@opentelemetry/api@1.9.1)(@types/node@24.19.5)(@vitest/browser-preview@5.1.0(@voidzero-dev/vite-plus-core@1.6.0(@types/node@24.19.5))(vitest@5.1.2))(vite@8.3.0(@types/node@24.19.5))
 
   '@vitest/utils@5.1.0':
     dependencies:
@@ -3014,7 +3009,7 @@ snapshots:
       convert-source-map: 2.0.0
       tinyrainbow: 3.2.0
 
-  '@voidzero-dev/vite-plus-core@1.6.0(@types/node@24.19.4)':
+  '@voidzero-dev/vite-plus-core@1.6.0(@types/node@24.19.5)':
     dependencies:
       '@oxc-project/runtime': 0.158.0
       '@oxc-project/types': 0.158.0
@@ -3022,7 +3017,7 @@ snapshots:
       postcss: 8.5.32
       yuku-parser: 0.19.0
     optionalDependencies:
-      '@types/node': 24.19.4
+      '@types/node': 24.19.5
       '@voidzero-dev/vite-plus-darwin-arm64': 1.6.0
       '@voidzero-dev/vite-plus-darwin-x64': 1.6.0
       '@voidzero-dev/vite-plus-linux-arm64-gnu': 1.6.0
@@ -3561,7 +3556,7 @@ snapshots:
       '@oxc-transform-react/binding-win32-ia32-msvc': 0.158.0
       '@oxc-transform-react/binding-win32-x64-msvc': 0.158.0
 
-  oxfmt@0.78.0(vite-plus@1.6.0(@opentelemetry/api@1.9.1)(@types/node@24.19.4)(playwright@1.65.2)):
+  oxfmt@0.78.0(vite-plus@1.6.0(@opentelemetry/api@1.9.1)(@types/node@24.19.5)(playwright@1.65.2)):
     dependencies:
       tinypool: 2.2.0
     optionalDependencies:
@@ -3584,7 +3579,7 @@ snapshots:
       '@oxfmt/binding-win32-arm64-msvc': 0.78.0
       '@oxfmt/binding-win32-ia32-msvc': 0.78.0
       '@oxfmt/binding-win32-x64-msvc': 0.78.0
-      vite-plus: 1.6.0(@opentelemetry/api@1.9.1)(@types/node@24.19.4)(playwright@1.65.2)
+      vite-plus: 1.6.0(@opentelemetry/api@1.9.1)(@types/node@24.19.5)(playwright@1.65.2)
 
   oxlint-tsgolint@7.0.2006:
     optionalDependencies:
@@ -3595,7 +3590,7 @@ snapshots:
       '@oxlint-tsgolint/win32-arm64': 7.0.2006
       '@oxlint-tsgolint/win32-x64': 7.0.2006
 
-  oxlint@1.93.0(oxlint-tsgolint@7.0.2006)(vite-plus@1.6.0(@opentelemetry/api@1.9.1)(@types/node@24.19.4)(playwright@1.65.2)):
+  oxlint@1.93.0(oxlint-tsgolint@7.0.2006)(vite-plus@1.6.0(@opentelemetry/api@1.9.1)(@types/node@24.19.5)(playwright@1.65.2)):
     optionalDependencies:
       '@oxlint/binding-android-arm-eabi': 1.93.0
       '@oxlint/binding-android-arm64': 1.93.0
@@ -3617,7 +3612,7 @@ snapshots:
       '@oxlint/binding-win32-ia32-msvc': 1.93.0
       '@oxlint/binding-win32-x64-msvc': 1.93.0
       oxlint-tsgolint: 7.0.2006
-      vite-plus: 1.6.0(@opentelemetry/api@1.9.1)(@types/node@24.19.4)(playwright@1.65.2)
+      vite-plus: 1.6.0(@opentelemetry/api@1.9.1)(@types/node@24.19.5)(playwright@1.65.2)
 
   p-limit@3.1.0:
     dependencies:
@@ -3694,7 +3689,7 @@ snapshots:
   rolldown@1.2.9:
     dependencies:
       '@oxc-project/types': 0.150.0
-      '@rolldown/pluginutils': 1.0.1
+      '@rolldown/pluginutils': 1.1.1
     optionalDependencies:
       '@rolldown/binding-android-arm-eabi': 1.2.9
       '@rolldown/binding-android-arm64': 1.2.9
@@ -3792,23 +3787,23 @@ snapshots:
 
   urlpattern-polyfill@10.1.0: {}
 
-  vite-plus@1.6.0(@opentelemetry/api@1.9.1)(@types/node@24.19.4)(playwright@1.65.2):
+  vite-plus@1.6.0(@opentelemetry/api@1.9.1)(@types/node@24.19.5)(playwright@1.65.2):
     dependencies:
       '@oxc-project/runtime': 0.158.0
       '@oxc-project/types': 0.158.0
       '@oxlint/plugins': 1.93.0
-      '@vitest/browser': 5.1.0(vite@8.3.0(@types/node@24.19.4))(vitest@5.1.2)
-      '@vitest/browser-preview': 5.1.0(vite@8.3.0(@types/node@24.19.4))(vitest@5.1.2)
-      '@vitest/mocker': 5.1.0(@voidzero-dev/vite-plus-core@1.6.0(@types/node@24.19.4))
+      '@vitest/browser': 5.1.0(vite@8.3.0(@types/node@24.19.5))(vitest@5.1.2)
+      '@vitest/browser-preview': 5.1.0(vite@8.3.0(@types/node@24.19.5))(vitest@5.1.2)
+      '@vitest/mocker': 5.1.0(@voidzero-dev/vite-plus-core@1.6.0(@types/node@24.19.5))
       '@vitest/pretty-format': 5.1.0
       '@vitest/snapshot': 5.1.0
       '@vitest/spy': 5.1.0
       '@vitest/utils': 5.1.0
-      oxfmt: 0.78.0(vite-plus@1.6.0(@opentelemetry/api@1.9.1)(@types/node@24.19.4)(playwright@1.65.2))
-      oxlint: 1.93.0(oxlint-tsgolint@7.0.2006)(vite-plus@1.6.0(@opentelemetry/api@1.9.1)(@types/node@24.19.4)(playwright@1.65.2))
+      oxfmt: 0.78.0(vite-plus@1.6.0(@opentelemetry/api@1.9.1)(@types/node@24.19.5)(playwright@1.65.2))
+      oxlint: 1.93.0(oxlint-tsgolint@7.0.2006)(vite-plus@1.6.0(@opentelemetry/api@1.9.1)(@types/node@24.19.5)(playwright@1.65.2))
       oxlint-tsgolint: 7.0.2006
-      vite: '@voidzero-dev/vite-plus-core@1.6.0(@types/node@24.19.4)'
-      vitest: 5.1.2(@opentelemetry/api@1.9.1)(@types/node@24.19.4)(@vitest/browser-preview@5.1.0(@voidzero-dev/vite-plus-core@1.6.0(@types/node@24.19.4))(vitest@5.1.2))(vite@8.3.0(@types/node@24.19.4))
+      vite: '@voidzero-dev/vite-plus-core@1.6.0(@types/node@24.19.5)'
+      vitest: 5.1.2(@opentelemetry/api@1.9.1)(@types/node@24.19.5)(@vitest/browser-preview@5.1.0(@voidzero-dev/vite-plus-core@1.6.0(@types/node@24.19.5))(vitest@5.1.2))(vite@8.3.0(@types/node@24.19.5))
     optionalDependencies:
       '@voidzero-dev/vite-plus-darwin-arm64': 1.6.0
       '@voidzero-dev/vite-plus-darwin-x64': 1.6.0
@@ -3854,7 +3849,7 @@ snapshots:
       - vue-tsc
       - yaml
 
-  vite@8.3.0(@types/node@24.19.4):
+  vite@8.3.0(@types/node@24.19.5):
     dependencies:
       lightningcss: 1.33.0
       picomatch: 4.0.7
@@ -3862,13 +3857,13 @@ snapshots:
       rolldown: 1.2.9
       tinyglobby: 0.2.17
     optionalDependencies:
-      '@types/node': 24.19.4
+      '@types/node': 24.19.5
       fsevents: 2.3.3
 
-  vitest@5.1.2(@opentelemetry/api@1.9.1)(@types/node@24.19.4)(@vitest/browser-preview@5.1.0(@voidzero-dev/vite-plus-core@1.6.0(@types/node@24.19.4))(vitest@5.1.2))(vite@8.3.0(@types/node@24.19.4)):
+  vitest@5.1.2(@opentelemetry/api@1.9.1)(@types/node@24.19.5)(@vitest/browser-preview@5.1.0(@voidzero-dev/vite-plus-core@1.6.0(@types/node@24.19.5))(vitest@5.1.2))(vite@8.3.0(@types/node@24.19.5)):
     dependencies:
       '@types/chai': 5.2.3
-      '@vitest/mocker': 5.1.2(vite@8.3.0(@types/node@24.19.4))
+      '@vitest/mocker': 5.1.2(vite@8.3.0(@types/node@24.19.5))
       chai: 6.3.0
       es-module-lexer: 2.3.2
       expect-type: 1.4.0
@@ -3879,12 +3874,12 @@ snapshots:
       tinybench: 6.2.4
       tinyexec: 1.3.1
       tinyglobby: 0.2.17
-      vite: 8.3.0(@types/node@24.19.4)
+      vite: 8.3.0(@types/node@24.19.5)
       why-is-node-running: 3.2.1
     optionalDependencies:
       '@opentelemetry/api': 1.9.1
-      '@types/node': 24.19.4
-      '@vitest/browser-preview': 5.1.0(vite@8.3.0(@types/node@24.19.4))(vitest@5.1.2)
+      '@types/node': 24.19.5
+      '@vitest/browser-preview': 5.1.0(vite@8.3.0(@types/node@24.19.5))(vitest@5.1.2)
     transitivePeerDependencies:
       - msw
 
