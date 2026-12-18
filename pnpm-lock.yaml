@@ -40,11 +40,11 @@ catalogs:
       specifier: 0.7.5
       version: 0.7.5
     markdown-it:
-      specifier: 15.0.3
-      version: 15.0.3
+      specifier: 15.1.0
+      version: 15.1.0
     oxc-transform-react:
-      specifier: 0.162.0
-      version: 0.162.0
+      specifier: 0.163.0
+      version: 0.163.0
     react:
       specifier: 19.3.1
       version: 19.3.1
@@ -71,7 +71,7 @@ importers:
         version: 0.19.2
       markdown-it:
         specifier: 'catalog:'
-        version: 15.0.3
+        version: 15.1.0
       react:
         specifier: 'catalog:'
         version: 19.3.1
@@ -105,13 +105,13 @@ importers:
         version: 19.3.0(@types/react@19.3.4)
       '@vitejs/plugin-react':
         specifier: 'catalog:'
-        version: 6.3.1(@rolldown/plugin-babel@0.2.4(@babel/core@7.29.7)(@babel/runtime@7.29.7)(rolldown@1.2.9)(vite@8.3.0(@types/node@24.19.5)))(babel-plugin-react-compiler@1.0.0)(oxc-transform-react@0.162.0)(vite@8.3.0(@types/node@24.19.5))
+        version: 6.3.1(@rolldown/plugin-babel@0.2.4(@babel/core@7.29.7)(@babel/runtime@7.29.7)(rolldown@1.2.9)(vite@8.3.0(@types/node@24.19.5)))(babel-plugin-react-compiler@1.0.0)(oxc-transform-react@0.163.0)(vite@8.3.0(@types/node@24.19.5))
       eslint-plugin-baseline-js:
         specifier: 'catalog:'
         version: 0.7.5(eslint@10.11.0)
       oxc-transform-react:
         specifier: 'catalog:'
-        version: 0.162.0
+        version: 0.163.0
       vite-plus:
         specifier: 'catalog:'
         version: 1.6.0(@opentelemetry/api@1.9.1)(@types/node@24.19.5)(playwright@1.65.2)
@@ -474,124 +474,124 @@ packages:
   '@oxc-project/types@0.158.0':
     resolution: {integrity: sha512-xZ66qA4WmLbTLlxH3mqMd8f9UKbaOzOT0ATwFf4DH/14pMgpUrtqtjyYzOQmgfl2a0iRAAMbQ9G1th/67jRzGw==}
 
-  '@oxc-transform-react/binding-android-arm-eabi@0.162.0':
-    resolution: {integrity: sha512-nAn81DJJiB5G9w7GWSRp4lP1WKRP2o6SpVO4osy4GF70wEo2gbg7PTP7Qesb75iRSo2h4Q0LiNrWKTCCj4g5Rg==}
+  '@oxc-transform-react/binding-android-arm-eabi@0.163.0':
+    resolution: {integrity: sha512-ZZL0UOJzY7hf9NaWjfizDcrtxP3mildkXA0OxT7FUx9IrRe0RJpDlPGLxntTnoJlIpj25xXe7D+3/JKm8r4igw==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [arm]
     os: [android]
 
-  '@oxc-transform-react/binding-android-arm64@0.162.0':
-    resolution: {integrity: sha512-Vc1Wkb31a0s7iCmPHu73cY/Rdx94P6Abv01rXN3D0gjiNBJSYJAG/iHM8TZRAFQkcRzKt3ypx3k8bRMJBsCadw==}
+  '@oxc-transform-react/binding-android-arm64@0.163.0':
+    resolution: {integrity: sha512-+yyC76oYsTRJSRa09SigqFatkJHdicJwk9jjMooyOtxaynDkzJxblrsATeVwoFne2vh2ASDzKijY+mSl+E2+nw==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [arm64]
     os: [android]
 
-  '@oxc-transform-react/binding-darwin-arm64@0.162.0':
-    resolution: {integrity: sha512-VfXhP1XPcFzZyWjYrUa8O+hi8sqsrgI+03LmhyDudPRFfLZwjuV1vmR5JtKBlr4cyKRIfPBGrmOQ6rvbgYTrvA==}
+  '@oxc-transform-react/binding-darwin-arm64@0.163.0':
+    resolution: {integrity: sha512-wiJfRCQcF6I81rhWE61REfY+QWc42CNE639c45hZnDuCJPCb43zJgpt8Rb/OtSHZvuzvh3+iK7cdI77nIPq7BQ==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [arm64]
     os: [darwin]
 
-  '@oxc-transform-react/binding-darwin-x64@0.162.0':
-    resolution: {integrity: sha512-RE4W7/T19HOpuJn0qatiGv4HOjFDFS11QCv3CqscWcDeyeXw8JWnwQ7J7/iGQnq8c38QHur5LhqxDg/ppi+FHw==}
+  '@oxc-transform-react/binding-darwin-x64@0.163.0':
+    resolution: {integrity: sha512-tJzKF6gpGUsyu2zBDSM1ogRrYl9lML5sBUpR7rIPo75TcY7mDUIIBA+k9wUULFj9qNGD6Fe9w48O0S57fA11pg==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [x64]
     os: [darwin]
 
-  '@oxc-transform-react/binding-freebsd-x64@0.162.0':
-    resolution: {integrity: sha512-s5NkS52fAGdpUnITL5KMGJT767g2fWGMcw1Y8BSjSv/6uKtn++zzD7pSfxfqyfdxDnhgHdGUG9/OtQUwWuHu/g==}
+  '@oxc-transform-react/binding-freebsd-x64@0.163.0':
+    resolution: {integrity: sha512-bfJsqu/xYfJO7OMtcMfLL0WvHxE6k9EiK4+jUZ4yLltiIGNtBSWFC7tTHHDlc1KXKNy6U2qzK+/hhqSH1OxleA==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [x64]
     os: [freebsd]
 
-  '@oxc-transform-react/binding-linux-arm-gnueabihf@0.162.0':
-    resolution: {integrity: sha512-XDi225GpUYjacS8S16J1p1caJ9TmBUxiDjSEatkMNgJf32Ik7Jx1Vb65NQB3EU1zwu/Svb+I/jsf9biImQH3wQ==}
+  '@oxc-transform-react/binding-linux-arm-gnueabihf@0.163.0':
+    resolution: {integrity: sha512-T6GrSBrTZurZjPyM1knkQGIOmX83kWipq14bP/Lnx3L3KhGk3/ok9Z1+2wjHiEN0d7BIbpo2+OuxqyunuNR5ZQ==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [arm]
     os: [linux]
 
-  '@oxc-transform-react/binding-linux-arm-musleabihf@0.162.0':
-    resolution: {integrity: sha512-HF+P7z1xqjOhAv+AL/7qYzRSuCp2jvzwrH7UYCbC/cSyH8c0n9oXiS42u1k0YkPaaR01wy3Vav0MNngs/ZjH1A==}
+  '@oxc-transform-react/binding-linux-arm-musleabihf@0.163.0':
+    resolution: {integrity: sha512-H1ajpwes8SrNa6KaI+D6jkUo2dxwqEWqVer7iLx4bqQ+aUFxhWZ3Q9mG088/paNuZizAxaBds1pPvBJnWjUWNw==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [arm]
     os: [linux]
 
-  '@oxc-transform-react/binding-linux-arm64-gnu@0.162.0':
-    resolution: {integrity: sha512-1Q5gGeyK797iuOHamwV2J3AwFrLFwCgCTLLSQAVGB3mcDj3i+8UZu6zIu0fmXTyZtPCcqv82vSlXxhPQKu+5rQ==}
+  '@oxc-transform-react/binding-linux-arm64-gnu@0.163.0':
+    resolution: {integrity: sha512-xBq7qt0r/oMRbyKrlDwU3Ar6DrVJsI+lkh/BQGBvVdSfT+LdKo4CZRnMh3rQ9h7S7qsG5LYwNZVV98EwJ4JCRQ==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [arm64]
     os: [linux]
     libc: [glibc]
 
-  '@oxc-transform-react/binding-linux-arm64-musl@0.162.0':
-    resolution: {integrity: sha512-cHiXIVZcsenwDxED0ud0JDFey3LQQXfuSB33WQu8tcN/+9gOPiedkmQygx61kiLBtHsfUM4JmQhFFohLfbT0yw==}
+  '@oxc-transform-react/binding-linux-arm64-musl@0.163.0':
+    resolution: {integrity: sha512-YTWI1XbQuK6nvV4S32n1o8jFGQvJHp2mjem71xZKFW2S5Foz6Iqfq2t/v8uwuFXJ+UdhBb74+T8SMxXXSNmSmQ==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [arm64]
     os: [linux]
     libc: [musl]
 
-  '@oxc-transform-react/binding-linux-ppc64-gnu@0.162.0':
-    resolution: {integrity: sha512-MgzK9KoQxt7H/TkESZ3MtxJUrTvxD+uDvsiq5H7zHlL7FvYmSZNQs6iKT6kRx5gnEyWMpqkY7HA56iRNR599eg==}
+  '@oxc-transform-react/binding-linux-ppc64-gnu@0.163.0':
+    resolution: {integrity: sha512-E10QrGUCAASmMCOFQ7R8T7h+WMJdc1puGj2kl++ZEKfnBknJZTU/fiCUwwaQ6vyMKJrbJkYR4kJ4U+N4m5IHXw==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [ppc64]
     os: [linux]
     libc: [glibc]
 
-  '@oxc-transform-react/binding-linux-riscv64-gnu@0.162.0':
-    resolution: {integrity: sha512-Bz5ng6Z3pbT3UI3Ld3Bi2wvxf5q6iN9KUDO2z+KlfLeG9Xl3Fm5sYnTgis+elKsxCOAJyx1iyNGRIYHfMGL0wA==}
+  '@oxc-transform-react/binding-linux-riscv64-gnu@0.163.0':
+    resolution: {integrity: sha512-7u1z3+z+UBJl1PDvBmnHlgEckfpOlp7cqps1z+zFu/XBfgpiks6hI1wHkh6Cex3WlgVkpSW/xKH8dvoIS6GLgA==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [riscv64]
     os: [linux]
     libc: [glibc]
 
-  '@oxc-transform-react/binding-linux-riscv64-musl@0.162.0':
-    resolution: {integrity: sha512-iXRhCdOIU/ffOiwbm/JlQSYs692DpcXzGFb8IwsNFnw87//CUEXHRNqBttV/Ju+ca8T3IEdBFp6fG53P+z19og==}
+  '@oxc-transform-react/binding-linux-riscv64-musl@0.163.0':
+    resolution: {integrity: sha512-UXh51U/U1zdaCz+Urzpde+T1Gdd1Ws6C88LxZW0m5dwJhOa0HnF+PTcPm/PCCH1qdnWZTfFOPw8mRy7WQFw84g==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [riscv64]
     os: [linux]
     libc: [musl]
 
-  '@oxc-transform-react/binding-linux-s390x-gnu@0.162.0':
-    resolution: {integrity: sha512-eVMYwreIi/KVuYXd7cRJIZsGmB0ekMYbDtXypAJOtLmOVJYRiljo33INZFY9VgKLa8xSkX3C6UBiFBIo9vPH/Q==}
+  '@oxc-transform-react/binding-linux-s390x-gnu@0.163.0':
+    resolution: {integrity: sha512-voAnFy9kozmSC6DdWCI0wZ78sigqED3F0aBdQTrXdTnoOC8jEf+JJBL028JOjoFzuIcRjFpO1ysyWWSpAC7NBA==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [s390x]
     os: [linux]
     libc: [glibc]
 
-  '@oxc-transform-react/binding-linux-x64-gnu@0.162.0':
-    resolution: {integrity: sha512-6wpAyhEBlmhFnjX0pZRH8/KlTqgvJXzKQsjfxJXvK+VW3kqMdeKUkhLyVwytfKD28pfgd9EwIyuA2aLtg4T7FA==}
+  '@oxc-transform-react/binding-linux-x64-gnu@0.163.0':
+    resolution: {integrity: sha512-/CXeck6wOeD7Y6rAZj3BeGdJBINq9k8dDhzF1qfFX8U6pmOvokNE1b54iBv29KoiFhIPrzXIpg3m06a8aPDCzA==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [x64]
     os: [linux]
     libc: [glibc]
 
-  '@oxc-transform-react/binding-linux-x64-musl@0.162.0':
-    resolution: {integrity: sha512-R91yoBRsLqpkRBJhvqbakRe+cbaopbPKvYs2CNif7u5NBIN/hjgqh3LiDQltu37ZNccOYSgfGoZH+8IqVgoVhg==}
+  '@oxc-transform-react/binding-linux-x64-musl@0.163.0':
+    resolution: {integrity: sha512-sbhdlobjft9lZ0A2D6Hl+EzW6jnKsfa/wRfx2BQymb/5R727NDrAdVWe5SD+EfCoh7nSKOpo35twUd8jx2slSw==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [x64]
     os: [linux]
     libc: [musl]
 
-  '@oxc-transform-react/binding-openharmony-arm64@0.162.0':
-    resolution: {integrity: sha512-PsHxYT5kkti5gwu7mwdQLAcsnos1bViwiqDA4TcpHBq6kf3jdoVQWv0oSyZb/aL7SRpI/iLNolDk43XUSvlKyg==}
+  '@oxc-transform-react/binding-openharmony-arm64@0.163.0':
+    resolution: {integrity: sha512-RJLZ84i97/QKgSvlExvfP3wEaG81IWfu7g+Kelnb0Fnpb/OOYSnhVcZCbOdMv7+WoYe1IF6+bFF4lzhbWzk+Yg==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [arm64]
     os: [openharmony]
 
-  '@oxc-transform-react/binding-win32-arm64-msvc@0.162.0':
-    resolution: {integrity: sha512-S4uhqUGeH7vHkLYU2bY8LSC20h4q/wm91VIeVL3MfnK35IYVbVT4uKKN2/TuPHuHEcC9E1/3V/LkPj0fcYyupg==}
+  '@oxc-transform-react/binding-win32-arm64-msvc@0.163.0':
+    resolution: {integrity: sha512-gX1icCl614okqZX8R0VAU5rLw+d4yGMV4cgexzrDs+HPtZlQt+Q6pnmjCL0pIf19OtxBkJcPUpstSPWYBI64vg==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [arm64]
     os: [win32]
 
-  '@oxc-transform-react/binding-win32-ia32-msvc@0.162.0':
-    resolution: {integrity: sha512-xj0AS1AEhXvyVbwCnPtOI/F5jw0fHoymBf39zc0h5CSeh6m4ZPK1/sd0Xa9ZoBhCLdGvUILz4Vbv7OeLeDXn2A==}
+  '@oxc-transform-react/binding-win32-ia32-msvc@0.163.0':
+    resolution: {integrity: sha512-DIJGw89fn1RlpErFuB0NGXlUCGjp1uGHLuqvXFM+LU6PcHPrma7iAYN6vHEFLsDSIApjik7jmxtZBI0gHGw+hw==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [ia32]
     os: [win32]
 
-  '@oxc-transform-react/binding-win32-x64-msvc@0.162.0':
-    resolution: {integrity: sha512-guRI87XCrZc2ccleJjME3YXxKyjr7AtzdKjxIgBR8tNQGPFMmDv08t/IEN9vq0bMkejszpb94tCbnprfQOCIHw==}
+  '@oxc-transform-react/binding-win32-x64-msvc@0.163.0':
+    resolution: {integrity: sha512-XfCMELkGLuO2piGiYbOvnksVE1NRZjy2zNM3ycLJpLTzlkSonFstqmDe7WfwsqiTtnDF6ges32/Kzi917E71WQ==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [x64]
     os: [win32]
@@ -1366,8 +1366,8 @@ packages:
     resolution: {integrity: sha512-9k3v7xcHwgdO/DruxGIg4HtjvlAZlcnsX/mzqUb1t3NkYnl9kK2UJ+Gq0io+vQf7iT//BD/HB/NBkUR1LWxoeA==}
     engines: {node: '>=14'}
 
-  argparse@3.0.3:
-    resolution: {integrity: sha512-Sn98ftV3KfsO8xfLPHG6oT8y+b0yvbrLgZjgPDXsharNY15tTAjqIsIju4S32nl6/iEUNNE4v+yL2Zhm8ooP3w==}
+  argparse@3.0.4:
+    resolution: {integrity: sha512-fwWK3Zq22l4XJJjx5mcBHGikIk+hJqO+32dPm0Jur7+rtG5x1scOjSfdT9ZKeWHPpsya/l0HHK4tDImBkTrtvA==}
 
   aria-query@5.3.0:
     resolution: {integrity: sha512-b0P0sZPKtyu8HkeRAfCq0IfURZK+SuwMjY1UXGBU27wpAiTwQAIlq56IbIO+ytk/JjS1fMR14ee5WBBfKi5J6A==}
@@ -1751,8 +1751,8 @@ packages:
     resolution: {integrity: sha512-WkUDrojuJs0xkgGf2udWxa3yGBRxPtxUkB79i6aCZLRgc7PM8fZe9TosfPDcvEpQZbuFASnHYmRLBLUbmLOIIA==}
     engines: {node: '>= 12.0.0'}
 
-  linkify-it@6.1.0:
-    resolution: {integrity: sha512-wJ/TwpSDTLepCrQoYWYIExIKg5Zchex2Nn5yk2mFnB+6PtdkHtyLx742md9csRjjOnGkKIS/RrbY7l8D6gT9Vw==}
+  linkify-it@6.1.2:
+    resolution: {integrity: sha512-cSnsAHdN6l53Dnq8OWZhivjOtShE/c39QDt891RYmA8KLN9Wt8szHE63V8Z7b2tTADnFnp5/i/Y07DHRzEUnTQ==}
 
   locate-path@6.0.0:
     resolution: {integrity: sha512-iPZK6eYjbxRu3uB4/WZ3EsEIMJFMqAoopl3R+zuq0UjcAm/MO6KCweDgPfP3elTztoKP3KtnVHxTn2NHBSDVUw==}
@@ -1771,8 +1771,8 @@ packages:
   magic-string@1.4.5:
     resolution: {integrity: sha512-oLLC2+YvQUfAa+vxoufE/yc1icb87M9iXIRqAoR/2EhE/8cb3SF/+Gi0c2By1B+5Vz2e2vQtUvHiu1+63Znh+w==}
 
-  markdown-it@15.0.3:
-    resolution: {integrity: sha512-+Az7Ojz3iRGu8KYMvJ6xVhvrxP3eE+vEtJX75Ow88XBpcQNV/0lGX5ZynIIBftREo4DC2jsveAMDaeltmm8QvQ==}
+  markdown-it@15.1.0:
+    resolution: {integrity: sha512-E6taz2PK9J4gjjLUWLEbUO3l6wnlxUMY4rD221N9SQgusthhVyumVewMFdH+qSnIvD6y4Gq5pcEpIhUCeVnsCQ==}
     hasBin: true
 
   mdurl@2.1.0:
@@ -1816,8 +1816,8 @@ packages:
     resolution: {integrity: sha512-6IpQ7mKUxRcZNLIObR0hz7lxsapSSIYNZJwXPGeF0mTVqGKFIXj1DQcMoT22S3ROcLyY/rz0PWaWZ9ayWmad9g==}
     engines: {node: '>= 0.8.0'}
 
-  oxc-transform-react@0.162.0:
-    resolution: {integrity: sha512-3a021XtU9ljvbSZvgE54CrIzw5DblsDNHuv04y+Rhyx+TlI6Xa4i7b0RLhj4e4fktoUkgdNAEk7OXYjE5qq8QQ==}
+  oxc-transform-react@0.163.0:
+    resolution: {integrity: sha512-KM99hrbcpxd3bjfr9uG5tkjuSshf34+howjDQ37E5EdGuue78hAoePyWdASPiRqnJl3Rpr8lzejSvpymsNNwCQ==}
     engines: {node: ^20.19.0 || >=22.12.0}
 
   oxfmt@0.78.0:
@@ -2568,61 +2568,61 @@ snapshots:
 
   '@oxc-project/types@0.158.0': {}
 
-  '@oxc-transform-react/binding-android-arm-eabi@0.162.0':
+  '@oxc-transform-react/binding-android-arm-eabi@0.163.0':
     optional: true
 
-  '@oxc-transform-react/binding-android-arm64@0.162.0':
+  '@oxc-transform-react/binding-android-arm64@0.163.0':
     optional: true
 
-  '@oxc-transform-react/binding-darwin-arm64@0.162.0':
+  '@oxc-transform-react/binding-darwin-arm64@0.163.0':
     optional: true
 
-  '@oxc-transform-react/binding-darwin-x64@0.162.0':
+  '@oxc-transform-react/binding-darwin-x64@0.163.0':
     optional: true
 
-  '@oxc-transform-react/binding-freebsd-x64@0.162.0':
+  '@oxc-transform-react/binding-freebsd-x64@0.163.0':
     optional: true
 
-  '@oxc-transform-react/binding-linux-arm-gnueabihf@0.162.0':
+  '@oxc-transform-react/binding-linux-arm-gnueabihf@0.163.0':
     optional: true
 
-  '@oxc-transform-react/binding-linux-arm-musleabihf@0.162.0':
+  '@oxc-transform-react/binding-linux-arm-musleabihf@0.163.0':
     optional: true
 
-  '@oxc-transform-react/binding-linux-arm64-gnu@0.162.0':
+  '@oxc-transform-react/binding-linux-arm64-gnu@0.163.0':
     optional: true
 
-  '@oxc-transform-react/binding-linux-arm64-musl@0.162.0':
+  '@oxc-transform-react/binding-linux-arm64-musl@0.163.0':
     optional: true
 
-  '@oxc-transform-react/binding-linux-ppc64-gnu@0.162.0':
+  '@oxc-transform-react/binding-linux-ppc64-gnu@0.163.0':
     optional: true
 
-  '@oxc-transform-react/binding-linux-riscv64-gnu@0.162.0':
+  '@oxc-transform-react/binding-linux-riscv64-gnu@0.163.0':
     optional: true
 
-  '@oxc-transform-react/binding-linux-riscv64-musl@0.162.0':
+  '@oxc-transform-react/binding-linux-riscv64-musl@0.163.0':
     optional: true
 
-  '@oxc-transform-react/binding-linux-s390x-gnu@0.162.0':
+  '@oxc-transform-react/binding-linux-s390x-gnu@0.163.0':
     optional: true
 
-  '@oxc-transform-react/binding-linux-x64-gnu@0.162.0':
+  '@oxc-transform-react/binding-linux-x64-gnu@0.163.0':
     optional: true
 
-  '@oxc-transform-react/binding-linux-x64-musl@0.162.0':
+  '@oxc-transform-react/binding-linux-x64-musl@0.163.0':
     optional: true
 
-  '@oxc-transform-react/binding-openharmony-arm64@0.162.0':
+  '@oxc-transform-react/binding-openharmony-arm64@0.163.0':
     optional: true
 
-  '@oxc-transform-react/binding-win32-arm64-msvc@0.162.0':
+  '@oxc-transform-react/binding-win32-arm64-msvc@0.163.0':
     optional: true
 
-  '@oxc-transform-react/binding-win32-ia32-msvc@0.162.0':
+  '@oxc-transform-react/binding-win32-ia32-msvc@0.163.0':
     optional: true
 
-  '@oxc-transform-react/binding-win32-x64-msvc@0.162.0':
+  '@oxc-transform-react/binding-win32-x64-msvc@0.163.0':
     optional: true
 
   '@oxfmt/binding-android-arm-eabi@0.78.0':
@@ -2912,14 +2912,14 @@ snapshots:
     dependencies:
       csstype: 3.2.3
 
-  '@vitejs/plugin-react@6.3.1(@rolldown/plugin-babel@0.2.4(@babel/core@7.29.7)(@babel/runtime@7.29.7)(rolldown@1.2.9)(vite@8.3.0(@types/node@24.19.5)))(babel-plugin-react-compiler@1.0.0)(oxc-transform-react@0.162.0)(vite@8.3.0(@types/node@24.19.5))':
+  '@vitejs/plugin-react@6.3.1(@rolldown/plugin-babel@0.2.4(@babel/core@7.29.7)(@babel/runtime@7.29.7)(rolldown@1.2.9)(vite@8.3.0(@types/node@24.19.5)))(babel-plugin-react-compiler@1.0.0)(oxc-transform-react@0.163.0)(vite@8.3.0(@types/node@24.19.5))':
     dependencies:
       '@rolldown/pluginutils': 1.1.1
       vite: 8.3.0(@types/node@24.19.5)
     optionalDependencies:
       '@rolldown/plugin-babel': 0.2.4(@babel/core@7.29.7)(@babel/runtime@7.29.7)(rolldown@1.2.9)(vite@8.3.0(@types/node@24.19.5))
       babel-plugin-react-compiler: 1.0.0
-      oxc-transform-react: 0.162.0
+      oxc-transform-react: 0.163.0
 
   '@vitest/browser-preview@5.1.0(vite@8.3.0(@types/node@24.19.5))(vitest@5.1.2)':
     dependencies:
@@ -3138,7 +3138,7 @@ snapshots:
 
   ansis@4.4.0: {}
 
-  argparse@3.0.3: {}
+  argparse@3.0.4: {}
 
   aria-query@5.3.0:
     dependencies:
@@ -3469,7 +3469,7 @@ snapshots:
       lightningcss-win32-arm64-msvc: 1.33.0
       lightningcss-win32-x64-msvc: 1.33.0
 
-  linkify-it@6.1.0:
+  linkify-it@6.1.2:
     dependencies:
       uc.micro: 3.0.0
 
@@ -3491,11 +3491,11 @@ snapshots:
     dependencies:
       '@jridgewell/sourcemap-codec': 1.6.0
 
-  markdown-it@15.0.3:
+  markdown-it@15.1.0:
     dependencies:
-      argparse: 3.0.3
+      argparse: 3.0.4
       entities: 8.1.0
-      linkify-it: 6.1.0
+      linkify-it: 6.1.2
       mdurl: 2.1.0
       punycode.js: 2.3.1
       uc.micro: 3.0.0
@@ -3534,27 +3534,27 @@ snapshots:
       type-check: 0.4.0
       word-wrap: 1.2.5
 
-  oxc-transform-react@0.162.0:
+  oxc-transform-react@0.163.0:
     optionalDependencies:
-      '@oxc-transform-react/binding-android-arm-eabi': 0.162.0
-      '@oxc-transform-react/binding-android-arm64': 0.162.0
-      '@oxc-transform-react/binding-darwin-arm64': 0.162.0
-      '@oxc-transform-react/binding-darwin-x64': 0.162.0
-      '@oxc-transform-react/binding-freebsd-x64': 0.162.0
-      '@oxc-transform-react/binding-linux-arm-gnueabihf': 0.162.0
-      '@oxc-transform-react/binding-linux-arm-musleabihf': 0.162.0
-      '@oxc-transform-react/binding-linux-arm64-gnu': 0.162.0
-      '@oxc-transform-react/binding-linux-arm64-musl': 0.162.0
-      '@oxc-transform-react/binding-linux-ppc64-gnu': 0.162.0
-      '@oxc-transform-react/binding-linux-riscv64-gnu': 0.162.0
-      '@oxc-transform-react/binding-linux-riscv64-musl': 0.162.0
-      '@oxc-transform-react/binding-linux-s390x-gnu': 0.162.0
-      '@oxc-transform-react/binding-linux-x64-gnu': 0.162.0
-      '@oxc-transform-react/binding-linux-x64-musl': 0.162.0
-      '@oxc-transform-react/binding-openharmony-arm64': 0.162.0
-      '@oxc-transform-react/binding-win32-arm64-msvc': 0.162.0
-      '@oxc-transform-react/binding-win32-ia32-msvc': 0.162.0
-      '@oxc-transform-react/binding-win32-x64-msvc': 0.162.0
+      '@oxc-transform-react/binding-android-arm-eabi': 0.163.0
+      '@oxc-transform-react/binding-android-arm64': 0.163.0
+      '@oxc-transform-react/binding-darwin-arm64': 0.163.0
+      '@oxc-transform-react/binding-darwin-x64': 0.163.0
+      '@oxc-transform-react/binding-freebsd-x64': 0.163.0
+      '@oxc-transform-react/binding-linux-arm-gnueabihf': 0.163.0
+      '@oxc-transform-react/binding-linux-arm-musleabihf': 0.163.0
+      '@oxc-transform-react/binding-linux-arm64-gnu': 0.163.0
+      '@oxc-transform-react/binding-linux-arm64-musl': 0.163.0
+      '@oxc-transform-react/binding-linux-ppc64-gnu': 0.163.0
+      '@oxc-transform-react/binding-linux-riscv64-gnu': 0.163.0
+      '@oxc-transform-react/binding-linux-riscv64-musl': 0.163.0
+      '@oxc-transform-react/binding-linux-s390x-gnu': 0.163.0
+      '@oxc-transform-react/binding-linux-x64-gnu': 0.163.0
+      '@oxc-transform-react/binding-linux-x64-musl': 0.163.0
+      '@oxc-transform-react/binding-openharmony-arm64': 0.163.0
+      '@oxc-transform-react/binding-win32-arm64-msvc': 0.163.0
+      '@oxc-transform-react/binding-win32-ia32-msvc': 0.163.0
+      '@oxc-transform-react/binding-win32-x64-msvc': 0.163.0
 
   oxfmt@0.78.0(vite-plus@1.6.0(@opentelemetry/api@1.9.1)(@types/node@24.19.5)(playwright@1.65.2)):
     dependencies:
