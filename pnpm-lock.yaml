@@ -37,8 +37,8 @@ catalogs:
       specifier: 6.3.1
       version: 6.3.1
     eslint-plugin-baseline-js:
-      specifier: 0.7.5
-      version: 0.7.5
+      specifier: 0.7.8
+      version: 0.7.8
     markdown-it:
       specifier: 15.1.0
       version: 15.1.0
@@ -108,7 +108,7 @@ importers:
         version: 6.3.1(@rolldown/plugin-babel@0.2.4(@babel/core@7.29.7)(@babel/runtime@7.29.7)(rolldown@1.2.9)(vite@8.3.0(@types/node@24.19.5)))(babel-plugin-react-compiler@1.0.0)(oxc-transform-react@0.163.0)(vite@8.3.0(@types/node@24.19.5))
       eslint-plugin-baseline-js:
         specifier: 'catalog:'
-        version: 0.7.5(eslint@10.11.0)
+        version: 0.7.8(eslint@10.11.0)
       oxc-transform-react:
         specifier: 'catalog:'
         version: 0.163.0
@@ -1496,8 +1496,8 @@ packages:
     resolution: {integrity: sha512-TtpcNJ3XAzx3Gq8sWRzJaVajRs0uVxA2YAkdb1jm2YkPz4G6egUFAyA3n5vtEIZefPk5Wa4UXbKuS5fKkJWdgA==}
     engines: {node: '>=10'}
 
-  eslint-plugin-baseline-js@0.7.5:
-    resolution: {integrity: sha512-AQ0Z24q/ZVwceC6m09D3HVD7Gi/+EgIzPjLOBONai5W6Jl2Gl0TA7dgwhtD/YuNIQAfn1Dr3GrQEqfT4hNKwAA==}
+  eslint-plugin-baseline-js@0.7.8:
+    resolution: {integrity: sha512-UeFpza+p36tk41/+AF3vGGc9HqjjyVgqJFupqkHuZdphK/vOqAmsL00HK9Ux5wH8nlbGgrF8J6BmoRodPsuG7A==}
     engines: {node: ^20.19.0 || >=22.12.0}
     peerDependencies:
       eslint: '>=9.29.0 <11'
@@ -3244,7 +3244,7 @@ snapshots:
 
   escape-string-regexp@4.0.0: {}
 
-  eslint-plugin-baseline-js@0.7.5(eslint@10.11.0):
+  eslint-plugin-baseline-js@0.7.8(eslint@10.11.0):
     dependencies:
       eslint: 10.11.0
       eslint-plugin-es-x: 9.7.0(eslint@10.11.0)
