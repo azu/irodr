@@ -7,8 +7,8 @@ settings:
 catalogs:
   default:
     '@netlify/blobs':
-      specifier: 11.1.13
-      version: 11.1.13
+      specifier: 11.1.14
+      version: 11.1.14
     '@playwright/test':
       specifier: 1.65.2
       version: 1.65.2
@@ -65,7 +65,7 @@ importers:
     dependencies:
       '@netlify/blobs':
         specifier: 'catalog:'
-        version: 11.1.13
+        version: 11.1.14
       '@stylexjs/stylex':
         specifier: 'catalog:'
         version: 0.19.2
@@ -392,20 +392,20 @@ packages:
     resolution: {integrity: sha512-9i1SR6tYeQ3o1beLeVMxhN6Fq513m9TZlTs+46+4JgvSNkaFoW9S4WrpV5MjzE+0CzVoC+dZ4RfZDIgW6+afnQ==}
     engines: {node: '>= 10'}
 
-  '@netlify/blobs@11.1.13':
-    resolution: {integrity: sha512-axYMxZHvQ6q1CytgTHKxKr9q1W0nCyH5DEDvtIuyPGwG6MHPOeVpcsIkisZn0Hb85Wl+ePsqTM683aCVr6UZOQ==}
+  '@netlify/blobs@11.1.14':
+    resolution: {integrity: sha512-eNYhf9CIMj0gcY89yFvAv5F0Du/gXfEZUMt8GO3Rxz+ZOdD4KlDutltelz8Csu+SEacvA1BWUmhFHXSpFuAN/A==}
     engines: {node: '>=22.12.0'}
 
-  '@netlify/dev-utils@6.1.2':
-    resolution: {integrity: sha512-xnUVPRs/hN8JF4/ZOUI1CtSVrGZVwz8+MCLuqJYqHM3+vcSqxlD9iX+tcDJPYB8Ly7t7Pu4h9mWt8XHJKzLebA==}
+  '@netlify/dev-utils@6.1.3':
+    resolution: {integrity: sha512-E7otBOg5O5Kl+V+MTlixMX9EUfm3ZldnE9z66pqOj9ZM3xQT+3ATPwBwIVmhZnyfmEBTcopGDMfL31bBoKTTDg==}
     engines: {node: '>=22.12.0'}
 
-  '@netlify/otel@7.0.10':
-    resolution: {integrity: sha512-E7XkEj/lv9HNf/MGDi+W54D2w+zZHq+uBSg9PTeIxwPAe4ArD9tW+r24P+NgdnQLfSz5NH5uhRJTpULoEFQL1A==}
+  '@netlify/otel@7.0.11':
+    resolution: {integrity: sha512-GtPsKKHNPBNS+hM9ZfNwwZWb13plZrXTG3UnI6uoftbzqCnCmRDpzG1Bi6S82MljoZQsIzFLkXe4WGOyzTuogg==}
     engines: {node: '>=22.12.0'}
 
-  '@netlify/runtime-utils@3.1.0':
-    resolution: {integrity: sha512-mzlRsXQCo9a9Y4W/jiKvPrDOgmoVu+QIsQ2Lehi7hFJD7KlvEsCucJ2i1DOgN3LpYVbo8gyrxmGZFT2Jlf6SHA==}
+  '@netlify/runtime-utils@3.2.0':
+    resolution: {integrity: sha512-HKHWxMgvsfrowLaJ7yT9cfwgUW+JqIWnJzI6229jWTayPw9Zo/h25NrRMOym+vAbQrt34j0GAL2Db3uzTnfnRg==}
     engines: {node: '>=22.12.0'}
 
   '@opentelemetry/api-logs@0.223.0':
@@ -2473,15 +2473,15 @@ snapshots:
       '@napi-rs/keyring-win32-ia32-msvc': 2.1.2
       '@napi-rs/keyring-win32-x64-msvc': 2.1.2
 
-  '@netlify/blobs@11.1.13':
+  '@netlify/blobs@11.1.14':
     dependencies:
-      '@netlify/dev-utils': 6.1.2
-      '@netlify/otel': 7.0.10
-      '@netlify/runtime-utils': 3.1.0
+      '@netlify/dev-utils': 6.1.3
+      '@netlify/otel': 7.0.11
+      '@netlify/runtime-utils': 3.2.0
     transitivePeerDependencies:
       - supports-color
 
-  '@netlify/dev-utils@6.1.2':
+  '@netlify/dev-utils@6.1.3':
     dependencies:
       '@napi-rs/keyring': 2.1.2
       '@whatwg-node/server': 0.11.0
@@ -2496,7 +2496,7 @@ snapshots:
       parse-gitignore: 2.0.0
       semver: 7.8.5
 
-  '@netlify/otel@7.0.10':
+  '@netlify/otel@7.0.11':
     dependencies:
       '@opentelemetry/api': 1.9.1
       '@opentelemetry/core': 2.12.0(@opentelemetry/api@1.9.1)
@@ -2506,7 +2506,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@netlify/runtime-utils@3.1.0': {}
+  '@netlify/runtime-utils@3.2.0': {}
 
   '@opentelemetry/api-logs@0.223.0':
     dependencies:
