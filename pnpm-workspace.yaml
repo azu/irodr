@@ -15,7 +15,7 @@ catalog:
   "@types/node": 24.19.5
   "@types/react": 19.3.4
   "@types/react-dom": 19.3.0
-  "@vitejs/plugin-react": 6.3.1
+  "@vitejs/plugin-react": 6.4.0
   eslint-plugin-baseline-js: 0.7.5
   markdown-it: 15.2.1
   # The React Compiler for @vitejs/plugin-react (react({ compiler: true })), Oxc's port of it.
