@@ -40,8 +40,8 @@ catalogs:
       specifier: 0.7.5
       version: 0.7.5
     markdown-it:
-      specifier: 15.2.0
-      version: 15.2.0
+      specifier: 15.2.1
+      version: 15.2.1
     oxc-transform-react:
       specifier: 0.164.0
       version: 0.164.0
@@ -71,7 +71,7 @@ importers:
         version: 0.19.2
       markdown-it:
         specifier: 'catalog:'
-        version: 15.2.0
+        version: 15.2.1
       react:
         specifier: 'catalog:'
         version: 19.3.1
@@ -1771,8 +1771,8 @@ packages:
   magic-string@1.4.5:
     resolution: {integrity: sha512-oLLC2+YvQUfAa+vxoufE/yc1icb87M9iXIRqAoR/2EhE/8cb3SF/+Gi0c2By1B+5Vz2e2vQtUvHiu1+63Znh+w==}
 
-  markdown-it@15.2.0:
-    resolution: {integrity: sha512-VNZbudCJJe79woBxhGjMtsUuJ3tyh+G7hG0HQRv5QpXx0CgoprqUuGsgeFPF5SjDe1IREN5OchFqx9YWVLk3NQ==}
+  markdown-it@15.2.1:
+    resolution: {integrity: sha512-PCYTS+RkUhupN3irJZ6xM2abuE0cBdG+Ppyxf+UTOd6t5m4zCS+iBcy2tkOSPmSxcpYRR7VvdIKP1HIf23GbrQ==}
     hasBin: true
 
   mdurl@2.1.0:
@@ -3491,7 +3491,7 @@ snapshots:
     dependencies:
       '@jridgewell/sourcemap-codec': 1.6.0
 
-  markdown-it@15.2.0:
+  markdown-it@15.2.1:
     dependencies:
       argparse: 3.0.4
       entities: 8.1.0
